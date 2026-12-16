@@ -250,7 +250,7 @@ export const education = [
   {
     degree: 'M.Sc. Computer Science',
     institute: 'School of Information Technology, IU Pune',
-    year: '2026',
+    year: '2026 - 2027',
     result: 'CGPA: 8.09',
   },
   {
